@@ -1,0 +1,20 @@
+{
+  "checkedOn": "2026-11-20",
+  "compatibleBackendCommit": "cbadcf9b2eb1f9d8966c318816e464b826177d9a",
+  "seedSha256": "00fa65b9b8ba291619ae48f3773c61d7948e852a413aca08ecb31abbb9dc26e6",
+  "sourceManifestFilesVerified": 39,
+  "publicTableCount": 14,
+  "knowledgeDocuments": 203,
+  "embeddedChunks": 203,
+  "embeddingModel": "text-embedding-3-large",
+  "embeddingDimensions": 1536,
+  "testsPassed": 80,
+  "subtestsPassed": 72,
+  "testWarnings": "One third-party anyio deprecation warning",
+  "ruff": "passed",
+  "composeConfiguration": "valid",
+  "databaseRestarted": false,
+  "liveDatabaseImportRetested": false,
+  "externalApiCallsMade": false,
+  "scope": "Offline release integrity, source hashes, tests, ignore rules and credential scan. Earlier live import evidence is in seed-verification.json."
+}

@@ -1,0 +1,379 @@
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ko">
+<head>
+ 	<!-- Global site tag (grag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-120722483-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config','UA-120722483-1');
+	</script>
+	<title>관보 키워드 검색 상세내용 보기</title>
+	
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<link href="/next/css/base.css" rel="stylesheet" type="text/css">
+	<link href="/next/css/gazette2011.css" rel="stylesheet" type="text/css">
+	<script type="text/javascript" src="/next/js/jquery-1.4.2.min.js"></script>
+	<script type="text/javascript" src="/next/js/jquery_portal_common.js"></script>
+	<script type="text/javascript" src="/next/js/jquery_gaette2011.js"></script>
+	<script type="text/javascript" src="/next/js/common.js"></script>
+
+</head>
+<body>
+<div id="wrap">
+	
+	<div id="skip-navigation">
+		<a href="#head">주메뉴 바로가기</a>
+		<a href="#sidebar">부메뉴 바로각기</a>
+		<a href="#contents">본문 바로각기</a>
+	</div><!-- end skip-navi -->
+	<div id="head">
+		<h1><a href="/next/gazette/viewMain.do"><img src="/next/images/gazette2011/top_text.gif"  alt="관보"></a></h1>
+		<div id="main-navi" class="main-navi">
+			<ul>
+				<li><a href="/next/gazette/viewMain.do"><img src="/next/images/gazette2011/top_menu01_off.gif" alt="Home 홈"></a></li>
+				<li><a href="/next/gazette/viewIntroduction01.do"><img src="/next/images/gazette2011/top_menu02_off.gif" alt="Introduction 관보소개"></a></li>
+				<li><a href="/next/gazette/formKeywordSearch.do"><img src="/next/images/gazette2011/top_menu03_off.gif" alt="Keyword Search 키워드검색"></a></li>
+				<li><a href="/next/gazette/listDateSearch.do"><img src="/next/images/gazette2011/top_menu04_off.gif" alt="Date Search 발행날짜검색"></a></li>
+				<li><a href="/next/gazette/viewRelatedDatum.do"><img src="/next/images/gazette2011/top_menu05_off.gif" alt="Organization 관련기관"></a></li>
+			</ul>
+		</div><!-- end main-navi -->
+		<div class="search-form">
+			<form name="totalSearchForm" id="totalSearchForm" action="/next/gazette/listKeywordSearch.do" method="post">
+			<fieldset>
+				<legend>통합 검색</legend>
+				<dl>
+					<dt><img src="/next/images/gazette2011/tit_search.gif" alt="통합검색 : "></dt>
+					<dd>
+						<select name="Q1" id="Q1" title="검색 옵션을 선택하세요">
+							<option value="total">전체</option>
+							<option value="title">고시명</option>
+							<option value="fseq">관보호수</option>
+							<option value="sseq">고시호수</option>
+						</select>
+						<input type="text" name="query1" id="query1" title="검색어를 입력하세요">
+						<input type="image" src="/next/images/gazette2011/btn_search01.gif" alt="검색" class="btn">
+						<a href="/next/gazette/formKeywordSearch.do"><img src="/next/images/gazette2011/btn_search02.gif"  alt="상세검색"></a>
+					</dd>
+				</dl>
+			</fieldset>
+			</form>
+		</div><!-- end search-form -->
+	</div><!-- end head -->
+	<div id="body">
+		<div class="page-contents">
+			
+			<div id="sidebar" class="sidebar type02">
+				<div class="side-menu">
+					<ul>
+						<li><a href="/next/gazette/formKeywordSearch.do">키워드검색</a></li>
+					</ul>
+				</div><!-- end side-menu -->
+				<dl>
+					<dt><img src="/next/images/gazette2011/tit_link_coll.gif" alt="컬렉션바로가기"></dt>
+					<dd>
+						<form action="/next/gazette/goRelationSite.do" method="post" onsubmit="goCollection(); return false;" name="collection" id="collection">
+							<fieldset>
+								<legend>컬렉션 바로가기</legend>
+								<select title="컬렉션을 선택하세요" id="collectionList" name="siteUrl">
+									<option>선택하세요</option>	
+									<option value="http://theme.archives.go.kr/next/indy/viewMain.do">독립운동관련판결문콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/acreage/viewMain.do">지적관련콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/publication/viewMain.do">정책정보콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/gazette/viewMain.do">관보콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/government/viewMain.do">조선총독부기록물콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/cabinet/viewMain.do">국무회의관련기록물콘텐츠</option>
+									<option value="http://theme.archives.go.kr/next/collection/viewJapaneseIntro.do">일제 강제동원 관련 명부</option>
+									<option value="http://theme.archives.go.kr/next/collection/viewPresidentMain.do">대통령콘텐츠</option>
+								</select>
+								<input type="image" src="/next/images/gazette2011/btn_go_collection.gif" alt="이동" class="btn">
+							</fieldset>
+						</form>
+					</dd>
+				</dl>
+			</div><!-- end sidebar -->
+			<div id="contents">
+				<h2><img src="/next/images/gazette2011/title_KeywordSearch.gif" alt="키워드검색"></h2>
+				<h3 class="type01"><img src="/next/images/gazette2011/s_title03.gif" alt="상세내용보기"></h3>	
+				<div class="view-detail">
+					<div class="detail-table">
+						<table summary="검색 결과를 순서 고시 내용과 관보명 발행날짜 편찬구분 개제의뢰기관 생산기관 관리 번호 정보 원문을 제공 하는 표 ">
+							<caption>검색결과</caption>
+							<colgroup>
+								<col width="11%">
+								<col width="39%">
+								<col width="11%">
+								<col width="39%">
+							</colgroup>
+							<tbody>
+								<tr>
+							<th scope="row"><img src="/next/images/gazette2011/detail_01.gif" alt="고시명"></th>
+							<td colspan="3">영북선북평묵호간평능신호소사용중지(철도청고시제123호)</td>
+								</tr>
+								<tr>
+							<th scope="row"><img src="/next/images/gazette2011/detail_02.gif" alt="관보명"></th>
+							<td colspan="3">관보제5277호(1969년6월19일)</td>
+								</tr>
+								<tr>
+							<th scope="row"><img src="/next/images/gazette2011/detail_03.gif" alt="발행날짜"></th>
+							<td class="first-cell">1969년 06월 19일</td>
+							<th scope="row"><img src="/next/images/gazette2011/detail_04.gif" alt="편찬구분"></th>
+							<td>고시</td>
+								</tr>
+								<tr>
+							<th scope="row"><img src="/next/images/gazette2011/detail_05.gif" alt="생산기관"></th>
+							<td class="first-cell">철도청</td>
+							<th scope="row"><img src="/next/images/gazette2011/detail_06.gif" alt="고시기관"></th>
+							<td>
+								
+									총무처 법무담당관
+								
+							</td>
+								</tr>
+								<tr>
+							<th scope="row"><img src="/next/images/gazette2011/detail_07.gif" alt="원문"></th>
+							<td class="first-cell">							
+							 
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030725" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림"><img src="/next/images/gazette2011/bttn_BrmSearch_view01.gif" alt="원문보기"></a>
+									
+									
+								
+								
+							
+							
+							</td>
+							<th scope="row"><img src="/next/images/gazette2011/detail_08.gif" alt="목차"></th>
+							<td>BA0191276</td>
+								</tr>
+							</tbody>
+						</table>
+					</div><!-- end info-table -->
+					<h3 class="type01"><img src="/next/images/gazette2011/s_title09.gif" alt="목차리스트"></h3>
+					<div class="list-item">
+						<ul>
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030717" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">재무부장관의소속청장에대한지휘에관한규정중개정령(재무부령제592호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030718" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">화물영업키로정표중개정(철도청훈령제2709호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030719" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">공유수면점용및공작물설치기간연장허가(건설부고시제350호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030720" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">공유수면매립면허(건설부고시제351호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030721" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">공유수면매립면허(건설부고시제352호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030722" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">전화관서의종류변경(체신부고시제74호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030723" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">역설치(철도청고시제121호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030724" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">신호장신설(철도청고시제122호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030725" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">영북선북평묵호간평능신호소사용중지(철도청고시제123호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030726" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">저작권및공연권등록(문화공보부공고제23호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030727" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">하주수색하주판명(철도청공고제174호)</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030728" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">인사발령</a>
+									
+									
+								
+							
+							
+							
+							<li>
+							
+								
+									
+									
+									
+										<a href="/viewer/common/archWebViewer.do?singleData=N&amp;archiveEventId=0028030729" target="_blank" onclick="winFullOpen(this.href, 'originViewNew'); return false;" title="새창에서 원문보기 열림">제6회기술사본시험최종합격자명단(과학기술처)</a>
+									
+									
+								
+							
+							
+							
+						</ul>
+					</div><!-- end list-item -->
+					<p class="go-list">
+						
+						<a href="/next/gazette/viewMain.do"><img src="/next/images/gazette2011/bttn_list.gif"  alt="목록"></a>
+						
+						
+					</p>
+				</div><!-- end view-detail -->
+			</div><!-- end contents -->
+		</div><!-- end page-contents -->
+		
+		<!-- <div id="quickbar">
+			<ul>
+				<li><a href="/next/board/formMinone.do"><img src="/next/images/gazette2011/sky_qna.gif" alt="Q&amp;A"></a></li>
+				<li><a href="/next/board/listFaq.do"><img src="/next/images/gazette2011/sky_faq.gif" alt="FAQ"></a></li>
+			</ul>
+		</div>end quickbar -->
+	</div><!-- end body -->
+	
+	<div id="foot">
+		<div class="related-site">
+			<form action="/next/gazette/goRelationSite.do" method="post" onsubmit="goRelatedSite(); return false;" name="relatedSite" id="relatedSite" target="_blank">
+			<fieldset>
+				<legend>관련사이트</legend>
+					<select title="관련사이트를 선택하세요" id="relatedSiteList" name="siteUrl">
+						<option value="">관련사이트</option>
+						<option value="http://www.dlibrary.go.kr/JavaClient/jsp/ndli/index.jsp?LOGSTATUS=notok&NLSSOTOKEN=">국가전자도서관</option>
+						<option value="http://www.dlibrary.go.kr/JavaClient/jsp/wonmun/index.jsp?LOGSTATUS=notok&NLSSOTOKEN=">국립중앙도서관 전자도서관</option>
+						<option value="http://www.mois.go.kr/frt/sub/a05/gwanboMain/screen.do">행정안전부</option>
+					</select>
+					<input type="image" src="/next/images/gazette2011/btn_go_collection.gif" alt="새창으로 관련사이트 열림" class="btn">
+				</fieldset>
+			</form>
+		</div><!-- end related-site -->
+		<address><img src="/next/images/gazette2011/address.gif"  alt="35208 대전광역시 서구 청사로 189 정부대전청사 2동 TEL: 042)481-1730 FAX: 042)472-3906"></address>
+		<p class="copy-right">
+			<img src="/next/images/gazette2011/copyright.gif"  alt="Copyright(c) National Archives &amp; Records Services. All Rights Reserved"></p>
+		<p class="site-logo"><img src="/next/images/gazette2011/foot_logo.gif" alt="국가기록원"></p>
+	</div><!-- end foot -->
+</div><!-- end wrap -->	
+</body>
+</html>
+ 

@@ -1,0 +1,38 @@
+{
+  "donghae_train_timetables.json": {
+    "bytes": 883579,
+    "sha256": "42ac23d7c93e267cb9d4890553d5858e0e8e75fae40549e8be57eca7df0e4b50"
+  },
+  "donghae_tourism.json": {
+    "bytes": 394885,
+    "sha256": "bc1bb7ff19ca7b0ae167b30787194936968aa60ce2ef3e1c4f7576dd2f9c2e7c"
+  },
+  "donghae_traffic_facilities.json": {
+    "bytes": 1498,
+    "sha256": "248bc42dbe89ba0bd780670e86177f9ab5a9ff06ac9d27d18c1fa8bc0dc908bd"
+  },
+  "tago_train_codes.json": {
+    "bytes": 50735,
+    "sha256": "5f9202bb00eba33285e8baec10994de6504b411f35c6c315b739807e363af9a2"
+  },
+  "collection_summary.json": {
+    "bytes": 2091,
+    "sha256": "9a5f860c3bdc261318deb55d0efa9d2c553c824dc1584a072d2d0c228c1f6b5e"
+  },
+  "traffic_diagnostics.json": {
+    "bytes": 952,
+    "sha256": "7ef9f54f0ed3bc110abcc4d76aaae6e5b37aad11d916819c54d745d51d39d648"
+  },
+  "README.txt": {
+    "bytes": 3893,
+    "sha256": "834167feb536c8b49f373f090d3883eb85e05b80c33ba33e41571ee670f3df57"
+  },
+  "collect_public_data.py": {
+    "bytes": 15997,
+    "sha256": "ee605de771a28abeb750557bbc6694e275c69161dc86856b3329f3535745d974"
+  },
+  "finalize_export.py": {
+    "bytes": 10147,
+    "sha256": "130c4b2d63be31fad5f87d26b54f2d8298b4c0edc3809f08dd3aebe2d5a29162"
+  }
+}

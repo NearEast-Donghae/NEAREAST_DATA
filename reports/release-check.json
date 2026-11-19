@@ -1,0 +1,17 @@
+{
+  "NearEast_Backend": {
+    "checkedFiles": 120,
+    "credentialMatches": 0,
+    "envExcluded": true
+  },
+  "NearEast_Data": {
+    "checkedFiles": 138,
+    "credentialMatches": 0,
+    "envExcluded": true
+  },
+  "NEAREAST_FRONT": {
+    "checkedFiles": 111,
+    "credentialMatches": 0,
+    "envExcluded": true
+  }
+}

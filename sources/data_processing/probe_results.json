@@ -1,0 +1,215 @@
+[
+  {
+    "service": "train",
+    "status": "success",
+    "fetched_at": "2026-11-19T21:32:19.962924+09:00",
+    "endpoint": "https://apis.data.go.kr/1613000/TrainInfo/GetCtyCodeList",
+    "parameters": {
+      "_type": "json"
+    },
+    "response": {
+      "response": {
+        "header": {
+          "resultCode": "00",
+          "resultMsg": "NORMAL SERVICE."
+        },
+        "body": {
+          "items": {
+            "item": [
+              {
+                "citycode": "11",
+                "cityname": "서울특별시"
+              },
+              {
+                "citycode": "12",
+                "cityname": "세종특별자치시"
+              },
+              {
+                "citycode": "21",
+                "cityname": "부산광역시"
+              },
+              {
+                "citycode": "22",
+                "cityname": "대구광역시"
+              },
+              {
+                "citycode": "23",
+                "cityname": "인천광역시"
+              },
+              {
+                "citycode": "24",
+                "cityname": "광주광역시"
+              },
+              {
+                "citycode": "25",
+                "cityname": "대전광역시"
+              },
+              {
+                "citycode": "26",
+                "cityname": "울산광역시"
+              },
+              {
+                "citycode": "31",
+                "cityname": "경기도"
+              },
+              {
+                "citycode": "32",
+                "cityname": "강원특별자치도"
+              },
+              {
+                "citycode": "33",
+                "cityname": "충청북도"
+              },
+              {
+                "citycode": "34",
+                "cityname": "충청남도"
+              },
+              {
+                "citycode": "35",
+                "cityname": "전북특별자치도"
+              },
+              {
+                "citycode": "36",
+                "cityname": "전라남도"
+              },
+              {
+                "citycode": "37",
+                "cityname": "경상북도"
+              },
+              {
+                "citycode": "38",
+                "cityname": "경상남도"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "service": "tour",
+    "status": "success",
+    "fetched_at": "2026-11-19T21:32:20.019529+09:00",
+    "endpoint": "https://apis.data.go.kr/B551011/KorService2/ldongCode2",
+    "parameters": {
+      "_type": "json",
+      "MobileOS": "ETC",
+      "MobileApp": "NearEastDataExport",
+      "lDongRegnCd": "51",
+      "pageNo": 1,
+      "numOfRows": 100
+    },
+    "response": {
+      "response": {
+        "header": {
+          "resultCode": "0000",
+          "resultMsg": "OK"
+        },
+        "body": {
+          "items": {
+            "item": [
+              {
+                "rnum": 1,
+                "code": "110",
+                "name": "춘천시"
+              },
+              {
+                "rnum": 2,
+                "code": "130",
+                "name": "원주시"
+              },
+              {
+                "rnum": 3,
+                "code": "150",
+                "name": "강릉시"
+              },
+              {
+                "rnum": 4,
+                "code": "170",
+                "name": "동해시"
+              },
+              {
+                "rnum": 5,
+                "code": "190",
+                "name": "태백시"
+              },
+              {
+                "rnum": 6,
+                "code": "210",
+                "name": "속초시"
+              },
+              {
+                "rnum": 7,
+                "code": "230",
+                "name": "삼척시"
+              },
+              {
+                "rnum": 8,
+                "code": "720",
+                "name": "홍천군"
+              },
+              {
+                "rnum": 9,
+                "code": "730",
+                "name": "횡성군"
+              },
+              {
+                "rnum": 10,
+                "code": "750",
+                "name": "영월군"
+              },
+              {
+                "rnum": 11,
+                "code": "760",
+                "name": "평창군"
+              },
+              {
+                "rnum": 12,
+                "code": "770",
+                "name": "정선군"
+              },
+              {
+                "rnum": 13,
+                "code": "780",
+                "name": "철원군"
+              },
+              {
+                "rnum": 14,
+                "code": "790",
+                "name": "화천군"
+              },
+              {
+                "rnum": 15,
+                "code": "800",
+                "name": "양구군"
+              },
+              {
+                "rnum": 16,
+                "code": "810",
+                "name": "인제군"
+              },
+              {
+                "rnum": 17,
+                "code": "820",
+                "name": "고성군"
+              },
+              {
+                "rnum": 18,
+                "code": "830",
+                "name": "양양군"
+              }
+            ]
+          },
+          "numOfRows": 18,
+          "pageNo": 1,
+          "totalCount": 18
+        }
+      }
+    }
+  },
+  {
+    "service": "traffic",
+    "status": "failed",
+    "error": "TimeoutError"
+  }
+]

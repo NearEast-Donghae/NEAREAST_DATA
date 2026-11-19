@@ -1,0 +1,45 @@
+{
+  "seedSha256": "00fa65b9b8ba291619ae48f3773c61d7948e852a413aca08ecb31abbb9dc26e6",
+  "sameFileInBackendAndData": true,
+  "counts": {
+    "data_reference_records": 21,
+    "knowledge_chunks": 203,
+    "knowledge_documents": 203,
+    "places": 135,
+    "planner_datasets": 1,
+    "planner_line_stations": 9,
+    "planner_locations": 138,
+    "planner_railway_lines": 6,
+    "planner_stations": 6,
+    "planner_train_segments": 1145,
+    "planner_transport_hubs": 3,
+    "timetable_snapshots": 1,
+    "train_services": 63,
+    "train_stops": 958
+  },
+  "requiredRevision": "0006_train_type_contract",
+  "freshComposeMigration": "passed",
+  "freshSeedImportAndRepeat": "passed",
+  "alembicCheck": "passed",
+  "apiStatuses": {
+    "/health/ready": 200,
+    "/api/v1/places": 200,
+    "/api/v1/stations/station_donghae/trains": 200,
+    "/api/v1/trains/1804": 200
+  },
+  "oldTrainNumberResolves": true,
+  "timeChanges": 0,
+  "privateTablesUnchanged": 9,
+  "vectors": {
+    "model": "text-embedding-3-large",
+    "dimensions": 1536,
+    "count": 203
+  },
+  "browserValidation": "deferred by user",
+  "remoteWrites": {
+    "backend": "https://github.com/NearEast-Donghae/NEAREAST_BACK/pull/23",
+    "frontend": "https://github.com/NearEast-Donghae/NEAREAST_FRONT/pull/6",
+    "dataUploaded": false,
+    "pullRequestsCreatedBy": "user"
+  }
+}

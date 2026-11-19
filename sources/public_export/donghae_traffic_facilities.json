@@ -1,0 +1,35 @@
+{
+  "service": "traffic",
+  "source_url": "https://www.data.go.kr/data/15095898/openapi.do",
+  "exported_at": "2026-11-19T21:34:09.575472+09:00",
+  "scope": "동해시 전체, 날짜·행정동 필터 없음",
+  "status": "failed",
+  "error": "HTTP 504 / SERVICETIMEOUT_ERROR / returnReasonCode 05: 서비스 연결실패 에러",
+  "count": null,
+  "items": null,
+  "note": "실제 시설 데이터는 수집하지 못했습니다. 0건이라는 뜻이 아닙니다.",
+  "diagnostics": [
+    {
+      "status": "failed",
+      "parameters": {
+        "pageNo": 1,
+        "numOfRows": 1,
+        "resultType": "json"
+      },
+      "error": "HTTP 504: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서비스 연결실패 에러\",\n      \"returnReasonCode\": \"05\"\n    }\n  }\n}\n",
+      "elapsed_seconds": 60.16
+    },
+    {
+      "status": "failed",
+      "parameters": {
+        "pageNo": 1,
+        "numOfRows": 1,
+        "resultType": "xml",
+        "CRT_YMD": "20151231",
+        "DONG_NM": "삼화동"
+      },
+      "error": "HTTP 504: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICETIMEOUT_ERROR</errMsg>\n  <returnAuthMsg>서비스 연결실패 에러</returnAuthMsg>\n  <returnReasonCode>05</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+      "elapsed_seconds": 60.16
+    }
+  ]
+}

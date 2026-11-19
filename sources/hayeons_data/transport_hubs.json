@@ -1,0 +1,211 @@
+[
+  {
+    "id": "place-bb346ea4-472c-586c-945d-7867bd5233a8",
+    "name": "동해시종합버스터미널",
+    "kind": "transport_hub",
+    "place_type": "passenger_terminal",
+    "address": "강원특별자치도 동해시 동해대로 5443",
+    "alternate_address": "강원특별자치도 동해시 평릉동 166-4",
+    "latitude": 37.527424,
+    "longitude": 129.103882,
+    "crs": "EPSG:4326",
+    "description": "동해시시설관리공단이 안내하는 버스터미널입니다.",
+    "visit_allowed": true,
+    "coordinate_ready": true,
+    "routing_ready": true,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 15,
+    "amenities": [
+      "parking"
+    ],
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 7,
+        "url": "https://www.dhsisul.org/pages/sub.htm?nav_code=new1701855784&mv_data=aWR4PTE0JnR5cGU9dHJhZmZpYw==||",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      },
+      {
+        "dataset": "terminals",
+        "file": "강원특별자치도 동해시_여객터미널정보_20261102.csv",
+        "record_number": 1,
+        "url": "https://www.data.go.kr/data/15040144/fileData.do",
+        "record_date": "2026-11-02",
+        "snapshot_date": "2026-11-02",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ],
+      "kind": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ],
+      "place_type": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ],
+      "address": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c",
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "alternate_address": [
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "description": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ],
+      "visit_allowed": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ],
+      "operator": [
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "facility_category": [
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "latitude": [
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "longitude": [
+        "source-9163db7e-367d-5d26-addb-03c3408c543c"
+      ],
+      "amenities": [
+        "source-f26da5f5-1538-589b-a033-740e25f81c7c"
+      ]
+    },
+    "operator": "동해시시설관리공단",
+    "facility_category": "여객터미널"
+  },
+  {
+    "id": "place-adfdbc39-93e8-54c8-8fe1-dac38b6b3e64",
+    "name": "동해항국제여객터미널",
+    "kind": "transport_hub",
+    "place_type": "passenger_terminal",
+    "address": "강원특별자치도 동해시 대동로 210",
+    "alternate_address": "강원특별자치도 동해시 송정동 1147",
+    "latitude": 37.491896,
+    "longitude": 129.125288,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": true,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 15,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "terminals",
+        "file": "강원특별자치도 동해시_여객터미널정보_20261102.csv",
+        "record_number": 3,
+        "url": "https://www.data.go.kr/data/15040144/fileData.do",
+        "record_date": "2026-11-02",
+        "snapshot_date": "2026-11-02",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "kind": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "place_type": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "address": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "alternate_address": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "operator": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "facility_category": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "latitude": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ],
+      "longitude": [
+        "source-ee426605-57ee-5dd6-9091-92ecc29ae02f"
+      ]
+    },
+    "operator": "두원상선 주식회사",
+    "facility_category": "여객선터미널"
+  },
+  {
+    "id": "place-4c0e378a-ff35-5e26-8991-a823f6764ab2",
+    "name": "묵호항연안여객선터미널",
+    "kind": "transport_hub",
+    "place_type": "passenger_terminal",
+    "address": "강원특별자치도 동해시 일출로 22(발한동)",
+    "alternate_address": "강원특별자치도 동해시 발한동 2-70",
+    "latitude": 37.550583,
+    "longitude": 129.112757,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": true,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 15,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "terminals",
+        "file": "강원특별자치도 동해시_여객터미널정보_20261102.csv",
+        "record_number": 2,
+        "url": "https://www.data.go.kr/data/15040144/fileData.do",
+        "record_date": "2026-11-02",
+        "snapshot_date": "2026-11-02",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "kind": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "place_type": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "address": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "alternate_address": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "operator": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "facility_category": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "latitude": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ],
+      "longitude": [
+        "source-0fd785ba-d3f3-503b-968e-31814471999d"
+      ]
+    },
+    "operator": "정도산업㈜",
+    "facility_category": "여객선터미널"
+  }
+]

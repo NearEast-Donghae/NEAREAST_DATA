@@ -1,0 +1,14 @@
+{
+  "database": "neareast_restore_9e263b77d6",
+  "counts": {
+    "users": 0,
+    "places": 135,
+    "knowledge_documents": 207,
+    "knowledge_chunks": 203,
+    "train_services": 63,
+    "planner_locations": 138,
+    "archivedDocuments": 4
+  },
+  "repeatImport": true,
+  "alembicCheck": true
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "rail-4f69f14b-b35e-5e6a-9c3d-1ab4010fbfb3",
+    "name": "강릉선(고속)",
+    "kind": "train_service",
+    "station_ids": [
+      "place-7006521f-07d7-5efc-89d8-fa60a05436b6",
+      "place-36966e99-6e7a-5779-8f60-921d77fdbc9c"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 169,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      },
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 172,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      }
+    ]
+  },
+  {
+    "id": "rail-b2834c5c-c8ad-5f8e-93dc-046b16c1fd3f",
+    "name": "동해-강릉 셔틀",
+    "kind": "train_service",
+    "station_ids": [
+      "place-7006521f-07d7-5efc-89d8-fa60a05436b6",
+      "place-36966e99-6e7a-5779-8f60-921d77fdbc9c"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 169,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      },
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 172,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      }
+    ]
+  },
+  {
+    "id": "rail-fb217b7e-36d9-558f-91f3-74a535c229ca",
+    "name": "동해선",
+    "kind": "railway_line",
+    "station_ids": [
+      "place-7006521f-07d7-5efc-89d8-fa60a05436b6",
+      "place-36966e99-6e7a-5779-8f60-921d77fdbc9c"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 5,
+        "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25904",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      },
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 6,
+        "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25904",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-43c63bbe-64c7-535e-9156-610350922aea"
+      }
+    ]
+  },
+  {
+    "id": "rail-d920bb11-8f29-5644-8195-cca1d9244626",
+    "name": "영동선",
+    "kind": "railway_line",
+    "station_ids": [
+      "place-7006521f-07d7-5efc-89d8-fa60a05436b6"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 169,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      }
+    ]
+  },
+  {
+    "id": "rail-51ad5cf4-69b4-54a4-98c7-3f1a7b589a3f",
+    "name": "태백선",
+    "kind": "railway_line",
+    "station_ids": [
+      "place-7006521f-07d7-5efc-89d8-fa60a05436b6"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 169,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      }
+    ]
+  },
+  {
+    "id": "rail-f0403b9e-24d9-5361-b321-e75c98278ca8",
+    "name": "묵호항선",
+    "kind": "railway_line",
+    "station_ids": [
+      "place-5f207c8c-7ed1-516a-86ef-5e56c9ff3843"
+    ],
+    "station_order_verified": false,
+    "geometry": null,
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 8,
+        "url": "https://www.codil.or.kr/filebank/original/RK/OTKCRK180993/OTKCRK180993.pdf",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-dec9ffb2-c57a-5a2a-a7dc-b3d34794356c"
+      }
+    ]
+  }
+]

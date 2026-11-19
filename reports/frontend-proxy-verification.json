@@ -1,0 +1,14 @@
+{
+  "signup": 201,
+  "/users/me": 200,
+  "/places": 200,
+  "/stations/station_chuam/trains": 200,
+  "/conversations": 200,
+  "profile": 200,
+  "conversation": 201,
+  "saveItinerary": 201,
+  "readItinerary": 200,
+  "password": 204,
+  "deleteAccount": 204,
+  "sessionAfterDelete": 401
+}

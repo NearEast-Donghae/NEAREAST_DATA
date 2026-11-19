@@ -1,0 +1,75 @@
+{
+  "exported_at": "2026-11-19T21:45:06.897765+09:00",
+  "scope": "동해시 중심",
+  "status": "partial",
+  "train": {
+    "status": "complete",
+    "date": "20261119",
+    "segment_count": 1145,
+    "query_count": 2772,
+    "nationwide_station_count": 349,
+    "station_summary": [
+      {
+        "nodeid": "NAT601605",
+        "nodename": "망상",
+        "citycode": "32",
+        "cityname": "강원특별자치도",
+        "distinct_departures": 0,
+        "distinct_arrivals": 0
+      },
+      {
+        "nodeid": "NAT601485",
+        "nodename": "동해",
+        "citycode": "32",
+        "cityname": "강원특별자치도",
+        "distinct_departures": 37,
+        "distinct_arrivals": 37
+      },
+      {
+        "nodeid": "NAT601545",
+        "nodename": "묵호",
+        "citycode": "32",
+        "cityname": "강원특별자치도",
+        "distinct_departures": 30,
+        "distinct_arrivals": 30
+      },
+      {
+        "nodeid": "NAT630064",
+        "nodename": "추암",
+        "citycode": "32",
+        "cityname": "강원특별자치도",
+        "distinct_departures": 0,
+        "distinct_arrivals": 0
+      }
+    ],
+    "source_url": "https://www.data.go.kr/data/15098552/openapi.do"
+  },
+  "tourism": {
+    "status": "complete",
+    "count": 114,
+    "types": {
+      "관광지": 48,
+      "음식점": 28,
+      "쇼핑": 14,
+      "숙박": 8,
+      "레포츠": 11,
+      "문화시설": 3,
+      "축제공연행사": 1,
+      "여행코스": 1
+    },
+    "source_url": "https://www.data.go.kr/data/15101578/openapi.do"
+  },
+  "traffic": {
+    "status": "failed",
+    "count": null,
+    "error": "HTTP 504 / SERVICETIMEOUT_ERROR / returnReasonCode 05: 서비스 연결실패 에러",
+    "source_url": "https://www.data.go.kr/data/15095898/openapi.do"
+  },
+  "validation": {
+    "train_queries_complete": true,
+    "tourism_api_total_matches": true,
+    "tourism_details_complete": true,
+    "tourism_content_ids_unique": true,
+    "api_key_absent_from_exports": true
+  }
+}

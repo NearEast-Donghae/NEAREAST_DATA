@@ -1,0 +1,318 @@
+{
+  "files": [
+    {
+      "file": "sources/hayeons_data/locations.csv",
+      "originalLocation": "hayeons_data/locations.csv",
+      "originalSha256": "34c054d1b744e492d90be6a0d8bafacb4d50d261b29ee9ecfdfc313ece94d618",
+      "sha256": "34c054d1b744e492d90be6a0d8bafacb4d50d261b29ee9ecfdfc313ece94d618",
+      "credentialRedacted": false,
+      "bytes": 237467
+    },
+    {
+      "file": "sources/hayeons_data/locations.json",
+      "originalLocation": "hayeons_data/locations.json",
+      "originalSha256": "6be01c7c13bcc9424d84fc3dd82a6f56d86664cde86ed823cfc9977d41f81d6a",
+      "sha256": "6be01c7c13bcc9424d84fc3dd82a6f56d86664cde86ed823cfc9977d41f81d6a",
+      "credentialRedacted": false,
+      "bytes": 325376
+    },
+    {
+      "file": "sources/hayeons_data/railway_lines.json",
+      "originalLocation": "hayeons_data/railway_lines.json",
+      "originalSha256": "29b5d351a3f1b99f644b2362a1b78c1e3cc49675095a2acb0eb269b55f5d2f2e",
+      "sha256": "29b5d351a3f1b99f644b2362a1b78c1e3cc49675095a2acb0eb269b55f5d2f2e",
+      "credentialRedacted": false,
+      "bytes": 5737
+    },
+    {
+      "file": "sources/hayeons_data/stations.json",
+      "originalLocation": "hayeons_data/stations.json",
+      "originalSha256": "0ac0c5effde298002e11da72c332be34c7b7fd43addbf53ee76b600d77cf7aa8",
+      "sha256": "0ac0c5effde298002e11da72c332be34c7b7fd43addbf53ee76b600d77cf7aa8",
+      "credentialRedacted": false,
+      "bytes": 15511
+    },
+    {
+      "file": "sources/hayeons_data/trains.json",
+      "originalLocation": "hayeons_data/trains.json",
+      "originalSha256": "03ad9d7d9dd4fdfd6ab42323b29614255e2e43cf09ec70aeabd9f71486d8aeee",
+      "sha256": "03ad9d7d9dd4fdfd6ab42323b29614255e2e43cf09ec70aeabd9f71486d8aeee",
+      "credentialRedacted": false,
+      "bytes": 1565998
+    },
+    {
+      "file": "sources/hayeons_data/transport_hubs.json",
+      "originalLocation": "hayeons_data/transport_hubs.json",
+      "originalSha256": "d25dad441771551afeb68419dd25c2c5e6f1a649065f745b1d713311258c735b",
+      "sha256": "d25dad441771551afeb68419dd25c2c5e6f1a649065f745b1d713311258c735b",
+      "credentialRedacted": false,
+      "bytes": 6836
+    },
+    {
+      "file": "sources/data_processing/collection_summary.json",
+      "originalLocation": "data_processing/collection_summary.json",
+      "originalSha256": "9a5f860c3bdc261318deb55d0efa9d2c553c824dc1584a072d2d0c228c1f6b5e",
+      "sha256": "9a5f860c3bdc261318deb55d0efa9d2c553c824dc1584a072d2d0c228c1f6b5e",
+      "credentialRedacted": false,
+      "bytes": 2091
+    },
+    {
+      "file": "sources/data_processing/collect_public_data.py",
+      "originalLocation": "data_processing/collect_public_data.py",
+      "originalSha256": "ee605de771a28abeb750557bbc6694e275c69161dc86856b3329f3535745d974",
+      "sha256": "ee605de771a28abeb750557bbc6694e275c69161dc86856b3329f3535745d974",
+      "credentialRedacted": false,
+      "bytes": 15997
+    },
+    {
+      "file": "sources/data_processing/donghae_tourism.json",
+      "originalLocation": "data_processing/donghae_tourism.json",
+      "originalSha256": "bc1bb7ff19ca7b0ae167b30787194936968aa60ce2ef3e1c4f7576dd2f9c2e7c",
+      "sha256": "bc1bb7ff19ca7b0ae167b30787194936968aa60ce2ef3e1c4f7576dd2f9c2e7c",
+      "credentialRedacted": false,
+      "bytes": 394885
+    },
+    {
+      "file": "sources/data_processing/donghae_traffic_facilities.json",
+      "originalLocation": "data_processing/donghae_traffic_facilities.json",
+      "originalSha256": "248bc42dbe89ba0bd780670e86177f9ab5a9ff06ac9d27d18c1fa8bc0dc908bd",
+      "sha256": "248bc42dbe89ba0bd780670e86177f9ab5a9ff06ac9d27d18c1fa8bc0dc908bd",
+      "credentialRedacted": false,
+      "bytes": 1498
+    },
+    {
+      "file": "sources/data_processing/donghae_train_timetables.json",
+      "originalLocation": "data_processing/donghae_train_timetables.json",
+      "originalSha256": "42ac23d7c93e267cb9d4890553d5858e0e8e75fae40549e8be57eca7df0e4b50",
+      "sha256": "42ac23d7c93e267cb9d4890553d5858e0e8e75fae40549e8be57eca7df0e4b50",
+      "credentialRedacted": false,
+      "bytes": 883579
+    },
+    {
+      "file": "sources/data_processing/finalize_export.py",
+      "originalLocation": "data_processing/finalize_export.py",
+      "originalSha256": "130c4b2d63be31fad5f87d26b54f2d8298b4c0edc3809f08dd3aebe2d5a29162",
+      "sha256": "130c4b2d63be31fad5f87d26b54f2d8298b4c0edc3809f08dd3aebe2d5a29162",
+      "credentialRedacted": false,
+      "bytes": 10147
+    },
+    {
+      "file": "sources/data_processing/manifest.json",
+      "originalLocation": "data_processing/manifest.json",
+      "originalSha256": "fcf84bd8270c524e77b79567d1fc86cf2d80572c83686ced18a4598f80487353",
+      "sha256": "fcf84bd8270c524e77b79567d1fc86cf2d80572c83686ced18a4598f80487353",
+      "credentialRedacted": false,
+      "bytes": 1262
+    },
+    {
+      "file": "sources/data_processing/probe_results.json",
+      "originalLocation": "data_processing/probe_results.json",
+      "originalSha256": "5ab32dee7f4e723ce1cce4495861e7851645cd12bd7d1d55c129b39e756b9c71",
+      "sha256": "5ab32dee7f4e723ce1cce4495861e7851645cd12bd7d1d55c129b39e756b9c71",
+      "credentialRedacted": false,
+      "bytes": 5579
+    },
+    {
+      "file": "sources/data_processing/README.txt",
+      "originalLocation": "data_processing/README.txt",
+      "originalSha256": "834167feb536c8b49f373f090d3883eb85e05b80c33ba33e41571ee670f3df57",
+      "sha256": "834167feb536c8b49f373f090d3883eb85e05b80c33ba33e41571ee670f3df57",
+      "credentialRedacted": false,
+      "bytes": 3893
+    },
+    {
+      "file": "sources/data_processing/tago_train_codes.json",
+      "originalLocation": "data_processing/tago_train_codes.json",
+      "originalSha256": "5f9202bb00eba33285e8baec10994de6504b411f35c6c315b739807e363af9a2",
+      "sha256": "5f9202bb00eba33285e8baec10994de6504b411f35c6c315b739807e363af9a2",
+      "credentialRedacted": false,
+      "bytes": 50735
+    },
+    {
+      "file": "sources/data_processing/traffic_api_documentation.html",
+      "originalLocation": "data_processing/traffic_api_documentation.html",
+      "originalSha256": "d3980c3c1362506aa400d20fb29bcfe92844821aca82834513e40b32ddcea0e6",
+      "sha256": "d3980c3c1362506aa400d20fb29bcfe92844821aca82834513e40b32ddcea0e6",
+      "credentialRedacted": false,
+      "bytes": 213718
+    },
+    {
+      "file": "sources/data_processing/traffic_diagnostics.json",
+      "originalLocation": "data_processing/traffic_diagnostics.json",
+      "originalSha256": "7ef9f54f0ed3bc110abcc4d76aaae6e5b37aad11d916819c54d745d51d39d648",
+      "sha256": "7ef9f54f0ed3bc110abcc4d76aaae6e5b37aad11d916819c54d745d51d39d648",
+      "credentialRedacted": false,
+      "bytes": 952
+    },
+    {
+      "file": "sources/data_processing/train_api_documentation.html",
+      "originalLocation": "data_processing/train_api_documentation.html",
+      "originalSha256": "4051fe4887fdc121440fd0148440d91f8d313de609222dab228f1e2316816bd8",
+      "sha256": "4051fe4887fdc121440fd0148440d91f8d313de609222dab228f1e2316816bd8",
+      "credentialRedacted": false,
+      "bytes": 214925
+    },
+    {
+      "file": "sources/previous_collection/gazette_19690619_1.jpg",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_19690619_1.jpg",
+      "originalSha256": "258e9705a0f891676081532e548e834cc3fad7f7d3ea106191d1de616cefec39",
+      "sha256": "258e9705a0f891676081532e548e834cc3fad7f7d3ea106191d1de616cefec39",
+      "credentialRedacted": false,
+      "bytes": 173051
+    },
+    {
+      "file": "sources/previous_collection/gazette_19690619_2.jpg",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_19690619_2.jpg",
+      "originalSha256": "8d52310351ca814f66f0d5680536ca7956980244521aa7f379c058136d3925da",
+      "sha256": "8d52310351ca814f66f0d5680536ca7956980244521aa7f379c058136d3925da",
+      "credentialRedacted": false,
+      "bytes": 345304
+    },
+    {
+      "file": "sources/previous_collection/gazette_19690619_3.jpg",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_19690619_3.jpg",
+      "originalSha256": "cdcbd011e939ddaa4f09836f6e1be2a41c1ae8c473a187483592c11f891c4704",
+      "sha256": "cdcbd011e939ddaa4f09836f6e1be2a41c1ae8c473a187483592c11f891c4704",
+      "credentialRedacted": false,
+      "bytes": 290551
+    },
+    {
+      "file": "sources/previous_collection/gazette_19690619_4.jpg",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_19690619_4.jpg",
+      "originalSha256": "e4cd4442cbe6c0f8cc043a3cb0fe5aec215f358e34fb12a2955c479a518fd42f",
+      "sha256": "e4cd4442cbe6c0f8cc043a3cb0fe5aec215f358e34fb12a2955c479a518fd42f",
+      "credentialRedacted": false,
+      "bytes": 214386
+    },
+    {
+      "file": "sources/previous_collection/gazette_notice.html",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_notice.html",
+      "originalSha256": "131c5164b742ed26225c28e165ff93ef3fa0c0593b1b3277ada721e12ba26175",
+      "sha256": "131c5164b742ed26225c28e165ff93ef3fa0c0593b1b3277ada721e12ba26175",
+      "credentialRedacted": false,
+      "bytes": 15693
+    },
+    {
+      "file": "sources/previous_collection/gazette_search.html",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_search.html",
+      "originalSha256": "85f45b044e9267745ce9f07b6b6cf07f12ac6054ce42622f1a9f603852aafcc9",
+      "sha256": "85f45b044e9267745ce9f07b6b6cf07f12ac6054ce42622f1a9f603852aafcc9",
+      "credentialRedacted": false,
+      "bytes": 46844
+    },
+    {
+      "file": "sources/previous_collection/gazette_search_0.html",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_search_0.html",
+      "originalSha256": "4519eca0ee6957a1c847a7aec5c729a6fd2c135ad821de79a4b9ed6d83a191fe",
+      "sha256": "4519eca0ee6957a1c847a7aec5c729a6fd2c135ad821de79a4b9ed6d83a191fe",
+      "credentialRedacted": false,
+      "bytes": 84092
+    },
+    {
+      "file": "sources/previous_collection/gazette_search_1.html",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_search_1.html",
+      "originalSha256": "c04c7e34429dfd3f717cf2ad6bb0de2f4b571a5a74eef174efd160474adf4b94",
+      "sha256": "c04c7e34429dfd3f717cf2ad6bb0de2f4b571a5a74eef174efd160474adf4b94",
+      "credentialRedacted": false,
+      "bytes": 29085
+    },
+    {
+      "file": "sources/previous_collection/gazette_viewer.html",
+      "originalLocation": "NearEast_Backend/data/raw/gazette_viewer.html",
+      "originalSha256": "ca3113fe845b890ddd6fcd72402d70e9fbb03d7d284bb9464c153b68522430bc",
+      "sha256": "ca3113fe845b890ddd6fcd72402d70e9fbb03d7d284bb9464c153b68522430bc",
+      "credentialRedacted": false,
+      "bytes": 65910
+    },
+    {
+      "file": "sources/previous_collection/kr_station_information.csv",
+      "originalLocation": "NearEast_Backend/data/raw/kr_station_information.csv",
+      "originalSha256": "4a44a840d08aa942ed63eb7c73b711eb217c3aca177f05ca16a7f48edd0cee98",
+      "sha256": "4a44a840d08aa942ed63eb7c73b711eb217c3aca177f05ca16a7f48edd0cee98",
+      "credentialRedacted": false,
+      "bytes": 292919
+    },
+    {
+      "file": "sources/previous_collection/travelerTrainRunInfo2_20261114_동해_824aa50fe0.json",
+      "originalLocation": "NearEast_Backend/data/raw/travelerTrainRunInfo2_20261114_동해_824aa50fe0.json",
+      "originalSha256": "2dff10ceefb4a3dddd8e923c0942ff2694be6fa4573264546c11bc0b89ecc8d6",
+      "sha256": "2dff10ceefb4a3dddd8e923c0942ff2694be6fa4573264546c11bc0b89ecc8d6",
+      "credentialRedacted": false,
+      "bytes": 17756
+    },
+    {
+      "file": "sources/public_export/donghae_train_timetables.json",
+      "originalLocation": "donghae_public_data_20261119.zip:donghae_train_timetables.json",
+      "originalSha256": "42ac23d7c93e267cb9d4890553d5858e0e8e75fae40549e8be57eca7df0e4b50",
+      "sha256": "42ac23d7c93e267cb9d4890553d5858e0e8e75fae40549e8be57eca7df0e4b50",
+      "credentialRedacted": false,
+      "bytes": 883579
+    },
+    {
+      "file": "sources/public_export/donghae_tourism.json",
+      "originalLocation": "donghae_public_data_20261119.zip:donghae_tourism.json",
+      "originalSha256": "bc1bb7ff19ca7b0ae167b30787194936968aa60ce2ef3e1c4f7576dd2f9c2e7c",
+      "sha256": "bc1bb7ff19ca7b0ae167b30787194936968aa60ce2ef3e1c4f7576dd2f9c2e7c",
+      "credentialRedacted": false,
+      "bytes": 394885
+    },
+    {
+      "file": "sources/public_export/donghae_traffic_facilities.json",
+      "originalLocation": "donghae_public_data_20261119.zip:donghae_traffic_facilities.json",
+      "originalSha256": "248bc42dbe89ba0bd780670e86177f9ab5a9ff06ac9d27d18c1fa8bc0dc908bd",
+      "sha256": "248bc42dbe89ba0bd780670e86177f9ab5a9ff06ac9d27d18c1fa8bc0dc908bd",
+      "credentialRedacted": false,
+      "bytes": 1498
+    },
+    {
+      "file": "sources/public_export/tago_train_codes.json",
+      "originalLocation": "donghae_public_data_20261119.zip:tago_train_codes.json",
+      "originalSha256": "5f9202bb00eba33285e8baec10994de6504b411f35c6c315b739807e363af9a2",
+      "sha256": "5f9202bb00eba33285e8baec10994de6504b411f35c6c315b739807e363af9a2",
+      "credentialRedacted": false,
+      "bytes": 50735
+    },
+    {
+      "file": "sources/public_export/collection_summary.json",
+      "originalLocation": "donghae_public_data_20261119.zip:collection_summary.json",
+      "originalSha256": "9a5f860c3bdc261318deb55d0efa9d2c553c824dc1584a072d2d0c228c1f6b5e",
+      "sha256": "9a5f860c3bdc261318deb55d0efa9d2c553c824dc1584a072d2d0c228c1f6b5e",
+      "credentialRedacted": false,
+      "bytes": 2091
+    },
+    {
+      "file": "sources/public_export/traffic_diagnostics.json",
+      "originalLocation": "donghae_public_data_20261119.zip:traffic_diagnostics.json",
+      "originalSha256": "7ef9f54f0ed3bc110abcc4d76aaae6e5b37aad11d916819c54d745d51d39d648",
+      "sha256": "7ef9f54f0ed3bc110abcc4d76aaae6e5b37aad11d916819c54d745d51d39d648",
+      "credentialRedacted": false,
+      "bytes": 952
+    },
+    {
+      "file": "sources/public_export/README.txt",
+      "originalLocation": "donghae_public_data_20261119.zip:README.txt",
+      "originalSha256": "834167feb536c8b49f373f090d3883eb85e05b80c33ba33e41571ee670f3df57",
+      "sha256": "834167feb536c8b49f373f090d3883eb85e05b80c33ba33e41571ee670f3df57",
+      "credentialRedacted": false,
+      "bytes": 3893
+    },
+    {
+      "file": "sources/public_export/manifest.json",
+      "originalLocation": "donghae_public_data_20261119.zip:manifest.json",
+      "originalSha256": "fcf84bd8270c524e77b79567d1fc86cf2d80572c83686ced18a4598f80487353",
+      "sha256": "fcf84bd8270c524e77b79567d1fc86cf2d80572c83686ced18a4598f80487353",
+      "credentialRedacted": false,
+      "bytes": 1262
+    },
+    {
+      "file": "sources/curation/train-types-20261121.json",
+      "originalLocation": "PR #19, f1d02aea4d4704102e69e9f219d5124df736c51d:alembic/versions/train_types.py (selected facts)",
+      "originalSha256": null,
+      "sha256": "02d3d21a6fe530550cd10d1e1a02ec47b46b7a9e69b29cafd2670d17552c7b39",
+      "credentialRedacted": false,
+      "bytes": 2513,
+      "method": "Selected manual observations; see SOURCES.md"
+    }
+  ],
+  "note": "Source files retain provenance; embedded credential values are redacted. PDFs excluded as requested."
+}

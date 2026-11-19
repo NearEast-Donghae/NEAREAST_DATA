@@ -1,0 +1,493 @@
+[
+  {
+    "id": "place-7006521f-07d7-5efc-89d8-fa60a05436b6",
+    "name": "동해역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": "강원특별자치도 동해시 동해역길 69",
+    "alternate_address": null,
+    "latitude": 37.498237,
+    "longitude": 129.12391,
+    "crs": "EPSG:4326",
+    "description": "동해선 KTX-이음 정차역입니다.",
+    "visit_allowed": true,
+    "coordinate_ready": true,
+    "routing_ready": true,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 5,
+        "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25904",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      },
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 169,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      },
+      {
+        "dataset": "tago",
+        "file": "tago_stations_20261119_export.json",
+        "record_number": 4,
+        "url": "https://www.data.go.kr/data/15098552/openapi.do",
+        "archive_member": "tago_train_codes.json",
+        "record_date": null,
+        "snapshot_date": "2026-11-19",
+        "fetched_at": "2026-11-19T21:36:02.645975+09:00",
+        "checked_at": null,
+        "source_id": "NAT601485",
+        "source_ref": "source-48349650-7589-5fd3-b370-c135c805d0f6"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "kind": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "place_type": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "address": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d",
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "description": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "visit_allowed": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "operation_status": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "passenger_handling": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d",
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "freight_handling": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "latitude": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "longitude": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "tago_station_id": [
+        "source-48349650-7589-5fd3-b370-c135c805d0f6"
+      ]
+    },
+    "operation_status": "operating",
+    "passenger_handling": true,
+    "freight_handling": true,
+    "railway_lines": [
+      "강릉선(고속)",
+      "동해-강릉 셔틀",
+      "동해선",
+      "영동선",
+      "태백선"
+    ],
+    "railway_line_sources": {
+      "강릉선(고속)": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "동해-강릉 셔틀": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "동해선": [
+        "source-52b2f5dc-e4bd-51dc-8055-842fed47735d"
+      ],
+      "영동선": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ],
+      "태백선": [
+        "source-0fb59243-02a4-5dac-8035-63c9427d643b"
+      ]
+    },
+    "tago_station_id": "NAT601485"
+  },
+  {
+    "id": "place-36966e99-6e7a-5779-8f60-921d77fdbc9c",
+    "name": "묵호역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": "강원특별자치도 동해시 해안로 520",
+    "alternate_address": null,
+    "latitude": 37.545955,
+    "longitude": 129.107776,
+    "crs": "EPSG:4326",
+    "description": "동해선 KTX-이음 정차역입니다.",
+    "visit_allowed": true,
+    "coordinate_ready": true,
+    "routing_ready": true,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 6,
+        "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25904",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-43c63bbe-64c7-535e-9156-610350922aea"
+      },
+      {
+        "dataset": "kr_stations",
+        "file": "국가철도공단_철도역 정보_20250711.csv",
+        "record_number": 172,
+        "url": "https://www.data.go.kr/data/15067652/fileData.do",
+        "record_date": "2021-09-29",
+        "snapshot_date": "2025-07-11",
+        "checked_at": null,
+        "source_id": null,
+        "source_ref": "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      },
+      {
+        "dataset": "tago",
+        "file": "tago_stations_20261119_export.json",
+        "record_number": 5,
+        "url": "https://www.data.go.kr/data/15098552/openapi.do",
+        "archive_member": "tago_train_codes.json",
+        "record_date": null,
+        "snapshot_date": "2026-11-19",
+        "fetched_at": "2026-11-19T21:36:02.645975+09:00",
+        "checked_at": null,
+        "source_id": "NAT601545",
+        "source_ref": "source-5faf92a9-07d6-5794-8100-abd0eeb8591e"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "kind": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "place_type": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "address": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea",
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "description": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "visit_allowed": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "operation_status": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ],
+      "passenger_handling": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea",
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "latitude": [
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "longitude": [
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "tago_station_id": [
+        "source-5faf92a9-07d6-5794-8100-abd0eeb8591e"
+      ]
+    },
+    "operation_status": "operating",
+    "passenger_handling": true,
+    "freight_handling": null,
+    "railway_lines": [
+      "강릉선(고속)",
+      "동해-강릉 셔틀",
+      "동해선"
+    ],
+    "railway_line_sources": {
+      "강릉선(고속)": [
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "동해-강릉 셔틀": [
+        "source-38b5d9bd-b8dc-5351-b643-1e9224d50d01"
+      ],
+      "동해선": [
+        "source-43c63bbe-64c7-535e-9156-610350922aea"
+      ]
+    },
+    "tago_station_id": "NAT601545"
+  },
+  {
+    "id": "place-5f207c8c-7ed1-516a-86ef-5e56c9ff3843",
+    "name": "묵호항역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": "강원특별자치도 동해시 향로봉길 91",
+    "alternate_address": null,
+    "latitude": null,
+    "longitude": null,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": false,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 1,
+        "url": "https://js119.gwd.go.kr/dh119/partici/partici_notice?articleSeq=11070643",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-ff6f0309-5bf4-5aec-b3b0-3d070957fb6e"
+      },
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 3,
+        "url": "https://info.korail.com/info/contents.do?key=870",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-1e707027-2140-50fc-98f5-55e516b249ed"
+      },
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 8,
+        "url": "https://www.codil.or.kr/filebank/original/RK/OTKCRK180993/OTKCRK180993.pdf",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-dec9ffb2-c57a-5a2a-a7dc-b3d34794356c"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-ff6f0309-5bf4-5aec-b3b0-3d070957fb6e"
+      ],
+      "kind": [
+        "source-ff6f0309-5bf4-5aec-b3b0-3d070957fb6e"
+      ],
+      "place_type": [
+        "source-ff6f0309-5bf4-5aec-b3b0-3d070957fb6e"
+      ],
+      "address": [
+        "source-ff6f0309-5bf4-5aec-b3b0-3d070957fb6e",
+        "source-1e707027-2140-50fc-98f5-55e516b249ed",
+        "source-dec9ffb2-c57a-5a2a-a7dc-b3d34794356c"
+      ],
+      "freight_handling": [
+        "source-1e707027-2140-50fc-98f5-55e516b249ed"
+      ]
+    },
+    "operation_status": null,
+    "passenger_handling": null,
+    "freight_handling": true,
+    "railway_lines": [
+      "묵호항선"
+    ],
+    "railway_line_sources": {
+      "묵호항선": [
+        "source-dec9ffb2-c57a-5a2a-a7dc-b3d34794356c"
+      ]
+    },
+    "tago_station_id": null
+  },
+  {
+    "id": "place-da93a316-ed90-55c1-9093-5ca12c3c561e",
+    "name": "삼화역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": "강원특별자치도 동해시 삼화로 54",
+    "alternate_address": null,
+    "latitude": null,
+    "longitude": null,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": false,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 2,
+        "url": "https://js119.gwd.go.kr/dh119/partici/partici_notice?articleSeq=11070643",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-f8edf210-acc4-5f86-ab85-ec1b6b3943bd"
+      },
+      {
+        "dataset": "verified_places",
+        "file": "verified_places.csv",
+        "record_number": 4,
+        "url": "https://info.korail.com/info/contents.do?key=870",
+        "record_date": null,
+        "snapshot_date": null,
+        "checked_at": "2026-11-19",
+        "source_id": null,
+        "source_ref": "source-80427418-eef8-5740-8025-8f143cb62225"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-f8edf210-acc4-5f86-ab85-ec1b6b3943bd"
+      ],
+      "kind": [
+        "source-f8edf210-acc4-5f86-ab85-ec1b6b3943bd"
+      ],
+      "place_type": [
+        "source-f8edf210-acc4-5f86-ab85-ec1b6b3943bd"
+      ],
+      "address": [
+        "source-f8edf210-acc4-5f86-ab85-ec1b6b3943bd",
+        "source-80427418-eef8-5740-8025-8f143cb62225"
+      ],
+      "freight_handling": [
+        "source-80427418-eef8-5740-8025-8f143cb62225"
+      ]
+    },
+    "operation_status": null,
+    "passenger_handling": null,
+    "freight_handling": true,
+    "railway_lines": [],
+    "railway_line_sources": {},
+    "tago_station_id": null
+  },
+  {
+    "id": "place-5b0e11c6-400b-5635-9de7-574ce7bc5e71",
+    "name": "망상역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": null,
+    "alternate_address": null,
+    "latitude": null,
+    "longitude": null,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": false,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "tago",
+        "file": "tago_stations_20261119_export.json",
+        "record_number": 1,
+        "url": "https://www.data.go.kr/data/15098552/openapi.do",
+        "archive_member": "tago_train_codes.json",
+        "record_date": null,
+        "snapshot_date": "2026-11-19",
+        "fetched_at": "2026-11-19T21:36:02.645975+09:00",
+        "checked_at": null,
+        "source_id": "NAT601605",
+        "source_ref": "source-64bc4c69-1e2d-5044-bad0-900b113c65fd"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-64bc4c69-1e2d-5044-bad0-900b113c65fd"
+      ],
+      "kind": [
+        "source-64bc4c69-1e2d-5044-bad0-900b113c65fd"
+      ],
+      "place_type": [
+        "source-64bc4c69-1e2d-5044-bad0-900b113c65fd"
+      ],
+      "tago_station_id": [
+        "source-64bc4c69-1e2d-5044-bad0-900b113c65fd"
+      ]
+    },
+    "operation_status": null,
+    "passenger_handling": null,
+    "freight_handling": null,
+    "railway_lines": [],
+    "railway_line_sources": {},
+    "tago_station_id": "NAT601605"
+  },
+  {
+    "id": "place-60e65921-b438-5439-b254-b4264ef28b7c",
+    "name": "추암역",
+    "kind": "station",
+    "place_type": "railway_station",
+    "address": null,
+    "alternate_address": null,
+    "latitude": null,
+    "longitude": null,
+    "crs": "EPSG:4326",
+    "description": null,
+    "visit_allowed": null,
+    "coordinate_ready": false,
+    "routing_ready": false,
+    "observed_stay_minutes": null,
+    "default_stay_minutes": 20,
+    "amenities": [],
+    "sources": [
+      {
+        "dataset": "tago",
+        "file": "tago_stations_20261119_export.json",
+        "record_number": 30,
+        "url": "https://www.data.go.kr/data/15098552/openapi.do",
+        "archive_member": "tago_train_codes.json",
+        "record_date": null,
+        "snapshot_date": "2026-11-19",
+        "fetched_at": "2026-11-19T21:36:02.645975+09:00",
+        "checked_at": null,
+        "source_id": "NAT630064",
+        "source_ref": "source-c8693e14-5425-5c1e-8e9c-1587b09beb3c"
+      }
+    ],
+    "field_sources": {
+      "name": [
+        "source-c8693e14-5425-5c1e-8e9c-1587b09beb3c"
+      ],
+      "kind": [
+        "source-c8693e14-5425-5c1e-8e9c-1587b09beb3c"
+      ],
+      "place_type": [
+        "source-c8693e14-5425-5c1e-8e9c-1587b09beb3c"
+      ],
+      "tago_station_id": [
+        "source-c8693e14-5425-5c1e-8e9c-1587b09beb3c"
+      ]
+    },
+    "operation_status": null,
+    "passenger_handling": null,
+    "freight_handling": null,
+    "railway_lines": [],
+    "railway_line_sources": {},
+    "tago_station_id": "NAT630064"
+  }
+]

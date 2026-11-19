@@ -1,0 +1,24 @@
+[
+  {
+    "status": "failed",
+    "parameters": {
+      "pageNo": 1,
+      "numOfRows": 1,
+      "resultType": "json"
+    },
+    "error": "HTTP 504: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서비스 연결실패 에러\",\n      \"returnReasonCode\": \"05\"\n    }\n  }\n}\n",
+    "elapsed_seconds": 60.16
+  },
+  {
+    "status": "failed",
+    "parameters": {
+      "pageNo": 1,
+      "numOfRows": 1,
+      "resultType": "xml",
+      "CRT_YMD": "20151231",
+      "DONG_NM": "삼화동"
+    },
+    "error": "HTTP 504: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICETIMEOUT_ERROR</errMsg>\n  <returnAuthMsg>서비스 연결실패 에러</returnAuthMsg>\n  <returnReasonCode>05</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+    "elapsed_seconds": 60.16
+  }
+]

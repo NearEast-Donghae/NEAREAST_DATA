@@ -1,0 +1,20 @@
+services:
+  data:
+    build:
+      context: ..
+      dockerfile: NearEast_Data/Dockerfile
+    env_file: .env
+    environment:
+      NEAREAST_DB_HOST: db
+      NEAREAST_DB_PORT: "5432"
+      NEAREAST_SEED_OUTPUT: /release/neareast.seed.gz
+    networks: [backend]
+    volumes:
+      - ./:/release
+      - ./sources:/data/sources:ro
+      - ./reports:/data/reports
+      - ./data/raw:/data/data/raw
+networks:
+  backend:
+    external: true
+    name: ${NEAREAST_DOCKER_NETWORK:-neareast-dev_default}
